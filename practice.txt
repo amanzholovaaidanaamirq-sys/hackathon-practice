@@ -1,0 +1,5 @@
+Hello! My name is Aidana.
+
+This is my first Git and GitHub practice project.
+
+I am preparing for a hackathon!ы
